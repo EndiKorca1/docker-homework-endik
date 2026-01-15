@@ -8,6 +8,6 @@ FROM eclipse-temurin:8-jre-jammy
 WORKDIR /app
 COPY --from=build /app/target/*.jar app.jar
 
-CMD ["java", "-Dspring.profiles.active=prod", "-Dspring.datasource.url=jdbc:postgresql://some-postgres:5432/blood", "-jar", "app.jar"]
+CMD ["java", "-jar", "app.jar"]
 
 EXPOSE 9095
